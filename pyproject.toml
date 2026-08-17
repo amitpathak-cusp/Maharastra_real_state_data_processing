@@ -1,0 +1,19 @@
+[project]
+name = "maharera-scraper"
+version = "0.1.0"
+description = "Scrapers for the MahaRERA public project portal"
+requires-python = ">=3.11"
+dependencies = [
+    "beautifulsoup4==4.15.0",
+    "bs4==0.0.2",
+    "lxml==6.1.1",
+    "pandas",
+    "pillow",
+    "playwright",
+    "pytesseract",
+    "requests==2.34.2",
+    "urllib3==2.7.0",
+]
+
+[tool.uv]
+package = false

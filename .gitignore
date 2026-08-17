@@ -1,0 +1,7 @@
+venv/
+.venv/
+dumping_zone/
+maharera_data/
+logs/
+__pycache__/
+*.pyc
