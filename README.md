@@ -39,6 +39,12 @@ uv run playwright install firefox   # needed by project_application_scraper.py a
 Then run any script as `uv run python -m scraper.<name>` in place of
 `venv/bin/python -m scraper.<name>` in the examples below - e.g.:
 
+First you have to scrap the project info from home page:
+```bash
+venv/bin/python -m scraper.project_info_scraper
+```
+then you have to run the following commands to scrap the detailed data of the indivisual projects
+
 ```bash
 uv run python -m scraper.certificate_scraper --pincode 441108
 uv run python -m scraper.project_details_scraper --reg P50500000005
